@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "roll-capture" do
-  version "0.3.2"
-  sha256 "d295228b0dcda1c8c87485e8fb4ff4537f96a6b54a49707e99096109c3208d86"
+  version "0.3.3"
+  sha256 "c3f5407fc12327a202b5005cd2727fbd948d52f2a9bca7023486e4b66b09fee8"
 
   # GitHub replaces spaces in uploaded asset names with dots: Roll.Capture-<ver>.dmg
   url "https://github.com/seanyao/roll-capture/releases/download/v#{version}/Roll.Capture-#{version}.dmg",
